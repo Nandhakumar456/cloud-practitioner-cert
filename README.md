@@ -2,7 +2,7 @@
 
 # AWS Cloud Practitioner Certification
 
-![AWS Certified Cloud Practitioner](https://images.credly.com/size=680x680/images/b4e9d2a7-754e-435f-9e1f-7b7b7b7b7b7b/AWS_Cloud_Practitioner_Badge.png) <!-- Optional: Replace with actual badge image if you have one -->
+![AWS Certified Cloud Practitioner](AWS CERTIFICATE.pdf) <!-- Optional: Replace with actual badge image if you have one -->
 
 ## 📜 Certification Details
 
